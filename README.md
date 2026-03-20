@@ -1,0 +1,1 @@
+# Studex Global Markets × KuCoin
